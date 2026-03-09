@@ -1,5 +1,4 @@
-# Excel Unblocker (ROE Utility)
-
+# Excel Unblocker 
 Small internal utility to remove **sheet-level protection** from authorized
 legacy Excel `.xlsx` files.
 
