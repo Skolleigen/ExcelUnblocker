@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+.vscode/
+
+# Outputs
+output/*.xlsx
+output/*.xls
+output/*.csv
+
+# Temp files
+
+# Build and distribution
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+*.log

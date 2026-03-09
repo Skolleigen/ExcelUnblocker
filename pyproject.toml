@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "excel-unblocker"
+version = "0.1.0"
+description = "Authorized Excel sheet protection remover for legacy files"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Developer"}
+]
+keywords = ["excel", "xlsx", "sheet-protection", "openpyxl", "automation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "openpyxl>=3.1.2"
+]
+
+[project.urls]
+Homepage = "https://github.com/Skolleigen/ExcelUnblocker"
+Repository = "https://github.com/Skolleigen/ExcelUnblocker.git"
+Issues = "https://github.com/Skolleigen/ExcelUnblocker/issues"
+Documentation = "https://github.com/Skolleigen/ExcelUnblocker#readme"
+
+[project.scripts]
+excel-unblocker = "excel_unblocker.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
